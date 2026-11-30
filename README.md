@@ -20,6 +20,9 @@ Power BI | Power Query (M) | DAX | Excel | Data Modeling
 
 ## Dataset Disclaimer
 This is a simulated case study created for analytical practice and portfolio demonstration. All business data and findings are illustrative, not actual client results.
+## Dashboard link on Power BI service: 
+https://app.powerbi.com/view?r=eyJrIjoiYTVhODQxY2MtMGViMS00NTM5LThmZDItY2ExNTQ2MWQyODliIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9&pageName=02d1766503ce23a84531  
+
 <img width="1109" height="753" alt="cover" src="https://github.com/user-attachments/assets/14332c15-becb-48d3-9fec-e75550e4f987" />
 
 
