@@ -20,3 +20,12 @@ Power BI | Power Query (M) | DAX | Excel | Data Modeling
 
 ## Dataset Disclaimer
 This is a simulated case study created for analytical practice and portfolio demonstration. All business data and findings are illustrative, not actual client results.
+<img width="1109" height="753" alt="cover" src="https://github.com/user-attachments/assets/14332c15-becb-48d3-9fec-e75550e4f987" />
+
+
+[Omni Channel-Ecommerce_Analytics_Case_Study_README.docx.pdf](https://github.com/user-attachments/files/35643235/Omni.Channel-Ecommerce_Analytics_Case_Study_README.docx.pdf)
+
+[Omni Channel E-Commerce Analytics Dashboard (1).pdf](https://github.com/user-attachments/files/35643265/Omni.Channel.E-Commerce.Analytics.Dashboard.1.pdf)
+
+
+
